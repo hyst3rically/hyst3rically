@@ -1,4 +1,4 @@
-<p align="center">## :sparkle: ᴀɴᴅ ᴛʜᴇ ᴜɴɪᴠᴇʀꜱᴇ ꜱᴀɪᴅ ɪ ʟᴏᴠᴇ ʏᴏᴜ ʙᴇᴄᴀᴜꜱᴇ ʏᴏᴜ ᴀʀᴇ ʟᴏᴠᴇ.
+## <p align="center"> :sparkle: ᴀɴᴅ ᴛʜᴇ ᴜɴɪᴠᴇʀꜱᴇ ꜱᴀɪᴅ ɪ ʟᴏᴠᴇ ʏᴏᴜ ʙᴇᴄᴀᴜꜱᴇ ʏᴏᴜ ᴀʀᴇ ʟᴏᴠᴇ.
 
 
 <p align="center">MOO / 20 / SHE/HER/ANY / AUDHD
