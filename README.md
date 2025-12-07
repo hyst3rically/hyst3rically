@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">## :sparkle: ᴀɴᴅ ᴛʜᴇ ᴜɴɪᴠᴇʀꜱᴇ ꜱᴀɪᴅ ɪ ʟᴏᴠᴇ ʏᴏᴜ ʙᴇᴄᴀᴜꜱᴇ ʏᴏᴜ ᴀʀᴇ ʟᴏᴠᴇ.
 
-<!--
-**hyst3rically/hyst3rically** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center">MOO / 20 / SHE/HER/ANY / AUDHD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+<p align="center">I'm a nervous fellow, but you are most welcome to cuddle/hang out! i may not be the most talkative though :^) please have some common decency and do not copy my skins! that's quite rude
+
+<p align="center">i do not roleplay very often, and attempting to do so with me when i am not may make me a bit awkward lol
+
+<p align="center">please refrain from talking to me if you are under 16! nothing personal, just makes me uncomfortable.
+
+<p align="center">oh, and i may be afk! idle status means i'm offtab, busy means i'm away from the computer, and online means i'm actively playing! it's safest to shoot me a whisper!!!
+
